@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="Fast mobile calculator for (x * 21) / y">
+  <title>Fast Formula Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app" aria-label="Fast calculator">
+    <header class="top">
+      <p class="formula">(x * 21) / y</p>
+      <h1>Fast Calculator</h1>
+    </header>
+
+    <section class="inputs" aria-label="Input values">
+      <button class="slot active" id="slot-x" type="button" aria-label="First number x">
+        <span>X</span>
+        <strong id="x-value">0</strong>
+      </button>
+      <button class="slot" id="slot-y" type="button" aria-label="Second number y">
+        <span>Y</span>
+        <strong id="y-value">0</strong>
+      </button>
+    </section>
+
+    <section class="result-wrap" aria-live="polite" aria-label="Result display">
+      <span>Result</span>
+      <output id="result-value">0</output>
+    </section>
+
+    <section class="pad" id="pad" aria-label="Number pad">
+      <button class="num" type="button" data-digit="1">1</button>
+      <button class="num" type="button" data-digit="2">2</button>
+      <button class="num" type="button" data-digit="3">3</button>
+      <button class="num" type="button" data-digit="4">4</button>
+      <button class="num" type="button" data-digit="5">5</button>
+      <button class="num" type="button" data-digit="6">6</button>
+      <button class="num" type="button" data-digit="7">7</button>
+      <button class="num" type="button" data-digit="8">8</button>
+      <button class="num" type="button" data-digit="9">9</button>
+      <button class="clear" type="button" data-action="clear">C</button>
+      <button class="num zero" type="button" data-digit="0">0</button>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
